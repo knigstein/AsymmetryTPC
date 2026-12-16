@@ -13,7 +13,7 @@ def plot_vector_diagrams(result, save_path="results/symmetric_vectors.png"):
     colors = ["#E69F00", "#009E73", "#D55E00"]
 
     fig, axes = plt.subplots(1, 2, figsize=(12, 5.5), subplot_kw={"projection": "polar"})
-    fig.suptitle("Векторные диаграммы симметричного режима (АИР100L4)", fontsize=13, fontweight="bold")
+    fig.suptitle("Векторные диаграммы режима работы", fontsize=13, fontweight="bold")
 
     # 1) Напряжения на зажимах двигателя
     ax_u = axes[0]
